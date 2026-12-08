@@ -1,0 +1,15 @@
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0.post1
+sqlalchemy>=2.0.23
+alembic>=1.12.1
+pymysql>=1.1.0
+cryptography>=41.0.5
+pydantic>=2.4.2
+pydantic-settings>=2.0.3
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+python-multipart>=0.0.6
+numpy>=1.26.2
+opencv-python-headless>=4.8.1.78
+# deepface / face_recognition dependencies if needed later
+web3>=6.11.1

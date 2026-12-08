@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Node / JS
+node_modules/
+dist/
+build/
+.npm/
+
+# Flutter
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+/build/
+*.DS_Store
+.idea/
+*.iml
+.vscode/
+
+# Hardhat
+cache/
+artifacts/
+
+# Model pengenalan wajah (diunduh otomatis, jangan di-commit)
+backend/models/
+*.onnx
+*.onnx.part
+
+# System
+Thumbs.db
+
+# Catatan & dokumen pribadi
+AKUN.MD
+BRAIN_DUMP.md
+CLAUDE.MD
+ANALISIS_DESAVOTE.md
+sesi.md
+sesi1.md
+sesi2.md
+sesi3.md
+PRD.MD
+ERD.MD
+DESAVOTE_Geuchik_Election_Presentation.pptx
+test_grabcut.png
+test_refined.png
+mobile/assets/images/test_grabcut.png
+mobile/assets/images/test_refined.png
+backend/clean_dummy_voters.py
+backend/sample_face_b64.txt
+*.log
+
+PRD.MD
+ERD.MD
+DESAVOTE_Geuchik_Election_Presentation.pptx
+test_grabcut.png
+test_refined.png
